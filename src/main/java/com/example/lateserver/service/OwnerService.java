@@ -1,10 +1,10 @@
 package com.example.lateserver.service;
 
-import com.realestate.dto.*;
-import com.realestate.exception.ResourceNotFoundException;
-import com.realestate.exception.UnauthorizedException;
-import com.realestate.model.*;
-import com.realestate.repository.*;
+import com.example.lateserver.dto.*;
+import com.example.lateserver.exception.ResourceNotFoundException;
+import com.example.lateserver.exception.UnauthorizedException;
+import com.example.lateserver.model.*;
+import com.example.lateserver.repository.*;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

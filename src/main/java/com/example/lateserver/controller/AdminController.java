@@ -1,11 +1,11 @@
 package com.example.lateserver.controller;
 
-import com.realestate.dto.UserProfileResponse;
-import com.realestate.exception.ResourceNotFoundException;
-import com.realestate.exception.UnauthorizedException;
-import com.realestate.model.User;
-import com.realestate.repository.UserRepository;
-import com.realestate.security.UserPrincipal;
+import com.example.lateserver.dto.UserProfileResponse;
+import com.example.lateserver.exception.ResourceNotFoundException;
+import com.example.lateserver.exception.UnauthorizedException;
+import com.example.lateserver.model.User;
+import com.example.lateserver.repository.UserRepository;
+import com.example.lateserver.security.UserPrincipal;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;

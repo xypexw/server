@@ -2,6 +2,7 @@ package com.example.lateserver.controller;
 
 import com.example.lateserver.dto.BookingRequest;
 import com.example.lateserver.dto.BookingResponse;
+import com.example.lateserver.security.UserPrincipal;
 import com.example.lateserver.service.BookingService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -19,9 +20,9 @@ import java.util.Map;
 @RequestMapping("/api/bookings")
 @RequiredArgsConstructor
 public class BookingController {
-    
+
     private final BookingService bookingService;
-    
+
     @PostMapping
     public ResponseEntity<BookingResponse> createBooking(
         @Valid @RequestBody BookingRequest request,
@@ -33,7 +34,7 @@ public class BookingController {
         );
         return ResponseEntity.ok(booking);
     }
-    
+
     @GetMapping
     public ResponseEntity<Page<BookingResponse>> getUserBookings(
         @AuthenticationPrincipal UserPrincipal userPrincipal,
@@ -47,7 +48,7 @@ public class BookingController {
         );
         return ResponseEntity.ok(bookings);
     }
-    
+
     @DeleteMapping("/{bookingId}")
     public ResponseEntity<Map<String, String>> cancelBooking(
         @PathVariable Long bookingId,

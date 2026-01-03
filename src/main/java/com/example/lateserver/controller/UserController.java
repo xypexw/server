@@ -1,9 +1,9 @@
 package com.example.lateserver.controller;
 
-import com.realestate.dto.UpdateProfileRequest;
-import com.realestate.dto.UserProfileResponse;
-import com.realestate.security.UserPrincipal;
-import com.realestate.service.UserService;
+import com.example.lateserver.dto.UpdateProfileRequest;
+import com.example.lateserver.dto.UserProfileResponse;
+import com.example.lateserver.security.UserPrincipal;
+import com.example.lateserver.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;

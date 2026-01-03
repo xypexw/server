@@ -1,6 +1,6 @@
 package com.example.lateserver.security;
 
-import com.realestate.model.User;
+import com.example.lateserver.model.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;

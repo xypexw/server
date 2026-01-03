@@ -1,8 +1,8 @@
 package com.example.lateserver.controller;
 
-import com.realestate.dto.PropertyResponse;
-import com.realestate.security.UserPrincipal;
-import com.realestate.service.FavoriteService;
+import com.example.lateserver.dto.PropertyResponse;
+import com.example.lateserver.security.UserPrincipal;
+import com.example.lateserver.service.FavoriteService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;

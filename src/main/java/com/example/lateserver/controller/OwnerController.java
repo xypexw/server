@@ -1,8 +1,8 @@
 package com.example.lateserver.controller;
 
-import com.realestate.dto.*;
-import com.realestate.security.UserPrincipal;
-import com.realestate.service.OwnerService;
+import com.example.lateserver.dto.*;
+import com.example.lateserver.security.UserPrincipal;
+import com.example.lateserver.service.OwnerService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

@@ -1,13 +1,13 @@
 package com.example.lateserver.service;
 
-import com.realestate.dto.BookingRequest;
-import com.realestate.dto.BookingResponse;
-import com.realestate.model.Booking;
-import com.realestate.model.Property;
-import com.realestate.model.User;
-import com.realestate.repository.BookingRepository;
-import com.realestate.repository.PropertyRepository;
-import com.realestate.repository.UserRepository;
+import com.example.lateserver.dto.BookingRequest;
+import com.example.lateserver.dto.BookingResponse;
+import com.example.lateserver.model.Booking;
+import com.example.lateserver.model.Property;
+import com.example.lateserver.model.User;
+import com.example.lateserver.repository.BookingRepository;
+import com.example.lateserver.repository.PropertyRepository;
+import com.example.lateserver.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

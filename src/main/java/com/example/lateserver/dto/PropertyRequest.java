@@ -1,6 +1,6 @@
 package com.example.lateserver.dto;
 
-import com.realestate.model.Property;
+import com.example.lateserver.model.Property;
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;

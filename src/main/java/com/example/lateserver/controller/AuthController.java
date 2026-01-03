@@ -1,9 +1,9 @@
 package com.example.lateserver.controller;
 
-import com.realestate.dto.AuthResponse;
-import com.realestate.dto.LoginRequest;
-import com.realestate.dto.RegisterRequest;
-import com.realestate.service.AuthService;
+import com.example.lateserver.dto.AuthResponse;
+import com.example.lateserver.dto.LoginRequest;
+import com.example.lateserver.dto.RegisterRequest;
+import com.example.lateserver.service.AuthService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

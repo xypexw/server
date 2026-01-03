@@ -1,6 +1,6 @@
 package com.example.lateserver.repository;
 
-import com.realestate.model.User;
+import com.example.lateserver.model.User;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
